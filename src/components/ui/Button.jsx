@@ -13,19 +13,22 @@ const sizes = {
   lg: 'px-7 py-3.5 text-body-sm rounded-lg',
 }
 
-export function Button({ variant = 'primary', size = 'md', className, children, ...props }) {
+export function Button({ variant = 'primary', size = 'md', href, className, children, ...props }) {
+  const classes = cn(
+    'inline-flex items-center gap-2 font-sans font-medium tracking-tight',
+    'transition-all duration-200 ease-smooth',
+    'active:scale-[0.98] disabled:opacity-40 disabled:pointer-events-none',
+    variants[variant],
+    sizes[size],
+    className
+  )
+
+  if (href) {
+    return <a href={href} className={classes}>{children}</a>
+  }
+
   return (
-    <button
-      className={cn(
-        'inline-flex items-center gap-2 font-sans font-medium tracking-tight',
-        'transition-all duration-200 ease-smooth',
-        'active:scale-[0.98] disabled:opacity-40 disabled:pointer-events-none',
-        variants[variant],
-        sizes[size],
-        className
-      )}
-      {...props}
-    >
+    <button className={classes} {...props}>
       {children}
     </button>
   )
