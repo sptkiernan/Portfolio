@@ -121,7 +121,7 @@ export default function Portfolio() {
       </section>
 
       {/* ── Work ─────────────────────────────────────────── */}
-      <section id="work" className="py-section border-t border-border">
+      <section id="work" className="py-section">
         <Container>
           <div className="flex items-baseline justify-between mb-12">
             <p className="font-sans text-label-sm text-text-subtle uppercase tracking-widest">
@@ -186,7 +186,7 @@ export default function Portfolio() {
       </section>
 
       {/* ── About ────────────────────────────────────────── */}
-      <section id="about" className="py-section border-t border-border">
+      <section id="about" className="py-section">
         <Container>
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
             <div>
@@ -254,7 +254,7 @@ export default function Portfolio() {
       </section>
 
       {/* ── Contact ──────────────────────────────────────── */}
-      <section id="contact" className="py-section-lg border-t border-border">
+      <section id="contact" className="py-section-lg">
         <Container size="narrow">
           <div className="text-center">
             <p className="font-sans text-label-sm text-text-subtle uppercase tracking-widest mb-6">
