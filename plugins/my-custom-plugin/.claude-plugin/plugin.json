@@ -1,0 +1,9 @@
+{
+  "name": "my-custom-plugin",
+  "version": "1.0.0",
+  "description": "Internal team tools and custom MCP hooks",
+  "author": {
+    "name": "sptkiernan",
+    "email": "kiernan.seanp@gmail.com"
+  }
+}
