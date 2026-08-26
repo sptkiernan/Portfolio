@@ -1,0 +1,6 @@
+{
+  "name": "portfolio-marketplace",
+  "owner": { "name": "sptkiernan", "email": "kiernan.seanp@gmail.com" },
+  "metadata": { "description": "Custom plugins", "version": "1.0.0" },
+  "plugins": []
+}
